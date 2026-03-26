@@ -1,0 +1,10 @@
+var: [int] a = 5;
+var: [int] b = 3;
+var: [int] sum = a + b;
+var: [int] diff = a - b;
+var: [int] prod = a * b;
+var: [int] quot = a / b;
+print sum;
+print diff;
+print prod;
+print quot;
